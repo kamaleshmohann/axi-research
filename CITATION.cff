@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Artificial Xtreme Intelligence (AXI): A Proposed Framework Beyond Artificial Superintelligence for Autonomous Scientific Discovery"
+type: report
+version: "1.0"
+date-released: 2026-12-09
+license: CC-BY-4.0
+url: "https://github.com/kamaleshmohann/axi-research"
+authors:
+  - family-names: Mohan
+    given-names: Kamalesh
+    orcid: "https://orcid.org/0009-0008-3398-3185"
+    affiliation: "Independent researcher, Chennai, India"
+keywords:
+  - Artificial Xtreme Intelligence
+  - AXI
+  - autonomous scientific discovery
+  - artificial superintelligence
+  - AI safety
+abstract: >-
+  Proposes Artificial Xtreme Intelligence (AXI), a capability class defined by
+  whether an AI system can pose new research questions, test them, and produce
+  knowledge that others independently verify. Position paper; not peer reviewed.
